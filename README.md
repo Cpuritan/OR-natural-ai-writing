@@ -1,6 +1,6 @@
 # Natural AI Writing for Operations Research
 
-[中文说明](README.zh-CN.md) · [Writing instructions](#choose-your-writing-instructions) · [Skills](#choose-a-skill) · [Setup](#setup)
+[中文说明](docs/README.zh-CN.md) · [Writing instructions](#choose-your-writing-instructions) · [Skills](#choose-a-skill) · [Setup](#setup)
 
 This collection helps researchers write operations research papers and proposals in English and Chinese. The global instructions guide how an assistant explains a decision, states assumptions, and reports evidence. Each skill guides a particular part of the manuscript.
 
@@ -8,7 +8,7 @@ This collection helps researchers write operations research papers and proposals
 
 | Instructions | When to use them |
 | --- | --- |
-| [Bilingual defaults](AGENTS.md) | You work in both languages and want consistent conventions for conversation, Python, Jupyter notebooks, and LaTeX. The default conversation language is Simplified Chinese. |
+| [Bilingual defaults](instructions/AGENTS.md) | You work in both languages and want consistent conventions for conversation, Python, Jupyter notebooks, and LaTeX. The default conversation language is Simplified Chinese. |
 | [Academic English](instructions/academic-en.md) | You are writing an OR manuscript in English and need to explain a model, qualify a guarantee, or interpret computational results. |
 | [中文学术写作](instructions/academic-zh.md) | You are writing a paper or proposal in Chinese and want to connect the decision problem, modeling assumptions, and practical implications. |
 
@@ -47,13 +47,13 @@ Download the [repository ZIP](https://github.com/Cpuritan/OR-natural-ai-writing/
 git clone https://github.com/Cpuritan/OR-natural-ai-writing.git
 ```
 
-Copy the text of your chosen instructions into the file for your assistant. If it already contains rules you use, merge the relevant sections. To install a skill, copy its entire folder from [`skills/`](skills/) into the skills directory. Keep the folder name and any supporting files, including `write-background/agents/openai.yaml`.
+Choose a file from [`instructions/`](instructions/) and copy its contents into the instruction file listed below for your assistant and scope. If it already contains rules you use, merge the relevant sections. To install a skill, copy its entire folder from [`skills/`](skills/) into the skills directory. Keep the folder name and any supporting files, including `write-background/agents/openai.yaml`.
 
 | Scope | Instruction file | Skills directory | Example invocation |
 | --- | --- | --- | --- |
 | Codex across projects | `~/.codex/AGENTS.md` | `~/.agents/skills/` | `$write-background` |
 | Google Antigravity across projects | `~/.gemini/GEMINI.md` | `~/.gemini/config/skills/` | `/write-background` |
-| One project in either assistant | `AGENTS.md` at the project root | `.agents/skills/` at the project root | Use the prefix for your assistant. |
+| One project in either assistant | `AGENTS.md` at the root of your project | `.agents/skills/` at the root of your project | Use the prefix for your assistant. |
 
 For example, a project that uses the literature review skill should contain `.agents/skills/writing-literature-review/SKILL.md`. Start a new chat in that project and invoke `$writing-literature-review` in Codex or `/writing-literature-review` in Antigravity.
 

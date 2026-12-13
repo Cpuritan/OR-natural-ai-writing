@@ -26,4 +26,4 @@ This is the **given–new principle**. Begin with something the reader can alrea
 
 **Keep the limits of a claim where the reader can see them.** If a scheduling method reduced delays in two simulations, write “The method reduced delays in both simulations.” The final three words tell the reader how far the evidence reaches. Removing them would make the sentence shorter and the claim broader.
 
-[Writing instructions](../AGENTS.md) · [Repository overview](../README.md)
+[Writing instructions](../instructions/AGENTS.md) · [Repository overview](../README.md)
