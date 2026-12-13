@@ -1,0 +1,7 @@
+interface:
+  display_name: "Write Background"
+  short_description: "Draft or revise the research background in any language"
+  default_prompt: "Use $write-background to draft the research background from my topic and sources, asking only for missing details that would change the argument."
+
+policy:
+  allow_implicit_invocation: false
