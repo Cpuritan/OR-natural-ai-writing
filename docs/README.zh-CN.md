@@ -1,25 +1,19 @@
 # 运筹学中英文学术写作指南
 
-[English](../README.md) · [全局指令](#选择写作指令) · [写作技能](#选择写作技能) · [安装与使用](#安装与使用)
+[English](../README.md) · [全局指令](#全局写作指令) · [写作技能](#选择写作技能) · [安装与使用](#安装与使用)
 
 这套指南面向用中文或英文撰写运筹学论文、研究计划和项目申请书的研究者。全局指令约定如何解释决策问题、交代模型假设和报告研究结果。写到研究背景或文献综述时，可以调用相应的技能，围绕手头的材料组织论证。
 
-## 选择写作指令
+## 全局写作指令
 
-| 指令 | 适用场景 |
-| --- | --- |
-| [中英文完整配置](../instructions/AGENTS.md) | 平时用简体中文交流，需要兼顾中英文写作、Python 和 Jupyter Notebook 代码注释、图表及 LaTeX 排版。 |
-| [中文学术写作](../instructions/academic-zh.md) | 撰写中文论文或研究计划，说明实际决策如何引出模型假设，以及研究结论在什么条件下可以指导决策。 |
-| [Academic English](../instructions/academic-en.md) | 撰写英文运筹学论文，解释模型结构，说明理论保证的成立条件，或报告计算实验结果。 |
-
-三份指令均可独立使用。中英文混合写作时，也可以采用完整配置，再从两份学术写作指令中选取需要的段落。
+[`AGENTS.md`](../instructions/AGENTS.md) 包含中英文写作准则，以及 Python、Jupyter Notebook 和 LaTeX 的使用约定。默认交流语言为简体中文。需要按项目调整时，可参考[英文使用说明](../instructions/README.md)。
 
 ## 选择写作技能
 
 | 技能 | 建议提供的材料 | 适用任务 |
 | --- | --- | --- |
-| [`write-background`](../skills/write-background/SKILL.md) | 研究问题、应用场景、相关文献或已有草稿 | 解释问题如何产生、为何值得研究，以及各条研究线索之间的关系。使用时需明确调用。 |
-| [`writing-literature-review`](../skills/writing-literature-review/SKILL.md) | 已经初筛的文献、阅读笔记或综述提纲 | 组织研究脉络，判断不同研究能否直接比较，并依据材料提炼尚未解决的问题。文献检索需另行完成。 |
+| [`write-background`](../skills/write-background/README.md) | 研究问题、应用场景、相关文献或已有草稿 | 解释问题如何产生、为何值得研究，以及各条研究线索之间的关系。使用时需明确调用。 |
+| [`writing-literature-review`](../skills/writing-literature-review/README.md) | 已经初筛的文献、阅读笔记或综述提纲 | 组织研究脉络，判断不同研究能否直接比较，并依据材料提炼尚未解决的问题。文献检索需另行完成。 |
 
 ### 同一个路径规划问题，怎样分别写背景和综述？
 
@@ -47,7 +41,7 @@
 git clone https://github.com/Cpuritan/OR-natural-ai-writing.git
 ```
 
-从 [`instructions/`](../instructions/) 中选择一份写作指令，按下表将内容复制到对应的指令文件中。已有个人或项目约定时，按需合并。安装技能时，从 [`skills/`](../skills/) 复制整个技能文件夹，保留原目录名和随附文件，包括 `write-background/agents/openai.yaml`。
+按下表将 [`instructions/AGENTS.md`](../instructions/AGENTS.md) 的内容复制到对应的指令文件中。已有个人或项目约定时，按需合并。安装技能时，从 [`skills/`](../skills/) 复制整个技能文件夹，保留原目录名和随附文件，包括 `write-background/agents/openai.yaml`。
 
 | 使用范围 | 指令文件 | 技能目录 | 调用示例 |
 | --- | --- | --- | --- |
