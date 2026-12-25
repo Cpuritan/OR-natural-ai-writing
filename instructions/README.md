@@ -6,9 +6,11 @@
 
 | Section | What it guides |
 | --- | --- |
-| General interaction, code, and LaTeX | How much explanation to give, which details to preserve when shortening a draft, and how to handle code comments, figure labels, and LaTeX prose. |
+| General interaction, code, and LaTeX | How much explanation to give, which details to preserve when shortening a draft, and how to handle code comments, figure labels, mathematical notation, and LaTeX prose. |
 | Chinese writing | How to develop one idea per paragraph, carry a familiar subject across sentences, and explain a mechanism in natural Chinese. |
 | English writing | How to keep technical terms consistent, choose tense and voice, and match the strength of a claim to its evidence. |
+
+When working with an existing manuscript or reference paper, keep its mathematical notation. If two papers use different symbols for the same quantity, explain how they correspond. Use the default notation only when the source and disciplinary conventions leave the choice open.
 
 Both language sections use the given–new principle. A sentence starts from something the reader can identify and adds the information needed for the next step. The [routing example](../docs/given-new.md) shows how this helps explain why a pickup location depends on the order of visits.
 

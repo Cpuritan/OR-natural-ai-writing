@@ -6,7 +6,7 @@
 
 ## 全局写作指令
 
-[`AGENTS.md`](../instructions/AGENTS.md) 包含中英文写作准则，以及 Python、Jupyter Notebook 和 LaTeX 的使用约定。默认交流语言为简体中文。需要按项目调整时，可参考[英文使用说明](../instructions/README.md)。
+[`AGENTS.md`](../instructions/AGENTS.md) 包含中英文写作准则、数学符号规范，以及 Python、Jupyter Notebook 和 LaTeX 的使用约定。默认交流语言为简体中文。需要按项目调整时，可参考[英文使用说明](../instructions/README.md)。
 
 ## 选择写作技能
 

@@ -6,7 +6,7 @@ This collection helps researchers write operations research papers and proposals
 
 ## Writing instructions
 
-[`AGENTS.md`](instructions/AGENTS.md) brings together the Chinese and English writing guidelines, along with conventions for Python, Jupyter notebooks, and LaTeX. Conversation defaults to Simplified Chinese. The [instructions guide](instructions/README.md) explains how to adapt these defaults to your project.
+[`AGENTS.md`](instructions/AGENTS.md) brings together the Chinese and English writing guidelines, along with conventions for mathematical notation, Python, Jupyter notebooks, and LaTeX. Conversation defaults to Simplified Chinese. The [instructions guide](instructions/README.md) explains how to adapt these defaults to your project.
 
 ## Choose a skill
 

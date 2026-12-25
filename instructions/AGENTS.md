@@ -13,6 +13,22 @@
 
 5. **Revision and condensation.** When revising, summarizing, or shortening a text, preserve the assumptions under which its conclusions hold, the scope of those conclusions, and any uncertainty that affects their interpretation. The revised wording must remain faithful to the original claims; when a high-level overview or strict length limit requires omitting granular assumptions, keep the wording calibrated so it does not imply a broader scope or stronger certainty.
 
+6. **Mathematical notation.** Preserve established notation in existing documents and follow disciplinary conventions. When reading, explaining, or building on a specific reference paper, retain its symbols and type styles. When synthesizing multiple papers with conflicting notation, explicitly clarify any symbol mappings.
+
+   Unless the document, reference paper, or disciplinary conventions dictate otherwise, use the following defaults.
+
+   - **Scalars, scalar realizations, and variable indices:** lowercase italics (`x`, `\alpha`, `\lambda`, `i`, `j`).
+   - **Scalar random variables:** uppercase italics (`X`, `Y`), paired with corresponding lowercase realizations (`x`, `y`).
+   - **Vectors:** bold lowercase letters (`\boldsymbol{x}`, `\boldsymbol{w}`).
+   - **Matrices:** bold uppercase letters (`\boldsymbol{M}`, `\boldsymbol{I}`).
+   - **General sets:** calligraphic uppercase letters (`\mathcal{U}`, `\mathcal{S}`).
+   - **Standard number sets, probability, and expectation:** blackboard bold uppercase letters (`\mathbb{R}`, `\mathbb{C}`, `\mathbb{P}`, `\mathbb{E}`).
+   - **Single-letter functions:** default math font (`f`, `h`, `\Omega`, `\sigma`).
+   - **Multi-letter functions and operators:** upright type with proper operator spacing. Use built-in LaTeX commands or `\operatorname{}` (`\log`, `\max`, `\operatorname{rank}`, `\operatorname{Var}`).
+   - **Descriptive subscripts, superscripts, and abbreviations:** upright type (`x_{\mathrm{ref}}`, `P_{\mathrm{max}}`).
+
+   Maintain consistent notation throughout the same mathematical exposition.
+
 ## 二、中文输出准则（适用于中文长文、分析报告、研究计划及学术写作）
 
 1. **主题聚焦与边界控制**：每段只围绕一个核心主题展开，原则上以主题句开篇。所有信息均须服务于当前论述主线，删去无关铺垫，不在概览层级提前堆砌超出当前粒度的技术细枝。
